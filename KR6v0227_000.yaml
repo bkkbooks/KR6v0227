@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0227/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大覺寺元尼墓誌銘并序
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0028.xml
+    old_id: I01n0028
+hash: sha256:f3f77e3fa86e406c8c39447e4376739e519ab57996bef84f8c54c05728a219a0

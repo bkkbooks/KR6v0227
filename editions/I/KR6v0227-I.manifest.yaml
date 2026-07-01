@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0227/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0227/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大覺寺元尼墓誌銘并序
+  identifiers:
+    krp: KR6v0227
+    cbeta: I01n0028
+    cbeta_old_id: I01n0028
+    authorityid: CA0008163
+    json_key: I0028
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0028.xml
+    old_id: I01n0028
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0227_000-I.yaml, hash: 'sha256:f3f77e3fa86e406c8c39447e4376739e519ab57996bef84f8c54c05728a219a0'}
+  - {seq: 1, filename: KR6v0227_001-I.yaml, hash: 'sha256:faf1db8c9cc9d0eafc9b3a589757871443e6a4b9472592c4915c2a9034303e63'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0227_000-I.markers.yaml, hash: 'sha256:f07302f36354eb6d4063d28ed1b1f913f7153b9578341d26c741c84c9904a356'}
+  - {seq: 1, role: markers, filename: assets/KR6v0227_001-I.markers.yaml, hash: 'sha256:49733480c5cd4fb98caddde2f2ab5e9eabf8fca7ae1277af1ed2643397f50161'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0227_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 820
+  label: 大覺寺元尼墓誌銘并序
+  type: juan
+  level: 1
+hash: sha256:b37957f9bb32d4c90758d2858cd89c081bf04e1a6e975a0cee60896be33552d9
