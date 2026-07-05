@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0227_000.yaml, hash: 'sha256:f3f77e3fa86e406c8c39447e4376739e519ab57996bef84f8c54c05728a219a0'}
-  - {seq: 1, filename: KR6v0227_001.yaml, hash: 'sha256:071cda134d46e6aa084000822a1dd0b428130d48392e6560688bea35aeac0474'}
+  - {seq: 1, filename: KR6v0227_001.yaml, hash: 'sha256:faf1db8c9cc9d0eafc9b3a589757871443e6a4b9472592c4915c2a9034303e63'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0227_001.markers.yaml, hash: 'sha256:f7a5a2eb4488d87597702c449af4fd9ed549615bd68464425d5052dc0c5328b1'}
+  - {seq: 0, role: markers, filename: assets/KR6v0227_000.markers.yaml, hash: 'sha256:8c67d1f7cdbb8045dd86768070a663f4bc69eb4a7907794c96860466ed426552'}
+  - {seq: 1, role: markers, filename: assets/KR6v0227_001.markers.yaml, hash: 'sha256:cda368913a6513d0fd6b30a2f35b9529acd71dfbc04824456804ce0c27e25b23'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 大覺寺元尼墓誌銘并序
   type: juan
   level: 1
-hash: sha256:9c36521f6a1ec6cfab047d3e0d12fb65a49fc6c6c499b4673d93d5fb963995d1
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:90214954735572134ec89112551586a7d9b9e44cf7f0cde273f64965d6d34a1b
