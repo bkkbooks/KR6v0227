@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0227/v1
 canonical_location: https://kanripo.org/bkk/KR6v0227/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 大覺寺元尼墓誌銘并序
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0227_000.yaml, hash: 'sha256:f3f77e3fa86e406c8c39447e4376739e519ab57996bef84f8c54c05728a219a0'}
-  - {seq: 1, filename: KR6v0227_001.yaml, hash: 'sha256:faf1db8c9cc9d0eafc9b3a589757871443e6a4b9472592c4915c2a9034303e63'}
+  - {seq: 1, filename: KR6v0227_001.yaml, hash: 'sha256:f6719df54d446ca29d0d55cf6655f8e05edea88a960463c70f6d9fcfbdfbf014'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0227_000.markers.yaml, hash: 'sha256:8c67d1f7cdbb8045dd86768070a663f4bc69eb4a7907794c96860466ed426552'}
-  - {seq: 1, role: markers, filename: assets/KR6v0227_001.markers.yaml, hash: 'sha256:cda368913a6513d0fd6b30a2f35b9529acd71dfbc04824456804ce0c27e25b23'}
+  - {seq: 1, role: markers, filename: assets/KR6v0227_001.markers.yaml, hash: 'sha256:50cf38ba09b6c8bf0dcdc316e056d53951af47f5ce4df60ca8467f839bdf5f12'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 大覺寺元尼墓誌銘并序
   type: juan
   level: 1
-hash: sha256:90214954735572134ec89112551586a7d9b9e44cf7f0cde273f64965d6d34a1b
+hash: sha256:1e090c30f3a974a94505bc33a06994e354abb8a7aa30699201cd854b90e72f17
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
